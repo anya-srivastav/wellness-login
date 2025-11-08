@@ -1,0 +1,146 @@
+body {
+  background-color: #f6fcf8;
+  font-family: "Poppins", sans-serif;
+  color: #1b3b28;
+  margin: 0;
+  padding: 0;
+}
+
+.login-page {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* 🌿 Logo section */
+.logo-section {
+  margin-bottom: 20px;
+}
+
+.main-logo {
+  width: 110px;
+  border-radius: 50%;
+  box-shadow: 0 0 25px rgba(27, 196, 125, 0.5);
+}
+
+.heading {
+  color: #1b3b28;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.tags {
+  margin-top: 8px;
+}
+
+.tags span {
+  display: inline-block;
+  color: #1b3b28;
+  background: #e8f7ee;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin: 3px;
+  font-size: 0.8rem;
+}
+
+/* 🌿 Card */
+.login-card {
+  background: white;
+  width: 350px;
+  margin: 20px auto;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(27, 59, 40, 0.08);
+}
+
+/* Tabs */
+.tab-switch {
+  background: #f2f8f4;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding: 4px;
+  margin-bottom: 15px;
+}
+
+.tab-switch button {
+  flex: 1;
+  border: none;
+  background: none;
+  padding: 8px 10px;
+  font-weight: 600;
+  color: #444;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-switch button.active {
+  background: #c8f3d6;
+  color: #0a9b56;
+}
+
+/* Inputs */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #cce3d3;
+  font-size: 0.9rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.primary-btn {
+  background: #1bc47d;
+  border: none;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #17a567;
+}
+
+.google-btn {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.or {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  margin-top: 25px;
+  color: #1b3b28;
+  font-size: 0.9rem;
+}
+
+footer small {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 5px;
+  color: #1b3b28;
+  opacity: 0.8;
+}
